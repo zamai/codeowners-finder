@@ -19,6 +19,7 @@ Design chosen 2026-12-12 from `prototype/panel-variants.html`: Tally (design A) 
 `chrome://extensions` → Developer mode → Load unpacked → this folder. After editing, click reload on the extension card, then reload the MR page.
 
 ## Notes
+- Web Store listing goes under Alex's personal Google account (decided 2026-12-12), public visibility.
 - Bump `version` in `manifest.json` with every change (minor for features, patch for fixes) so the loaded build is visible on `chrome://extensions`.
 - Verified 2026-12-11: GitLab's Reviewers sidebar picks up an API-added reviewer live (realtime), within ~2s.
 
