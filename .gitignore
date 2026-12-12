@@ -2,3 +2,4 @@ prototype/
 .DS_Store
 *.zip
 dist/
+store/raw/
