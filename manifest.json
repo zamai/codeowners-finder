@@ -1,13 +1,26 @@
 {
   "manifest_version": 3,
   "name": "Codeowners Finder",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Request reviewers for an MR's missing approvals.",
   "content_scripts": [
     {
-      "matches": ["https://gitlab.com/*/-/merge_requests/*"],
-      "js": ["missing.js", "content.js"],
-      "css": ["panel.css"]
+      "matches": [
+        "https://gitlab.com/*/-/merge_requests/*"
+      ],
+      "js": [
+        "missing.js",
+        "content.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
     }
-  ]
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
 }
